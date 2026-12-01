@@ -150,7 +150,7 @@ jobs:
 
       - name: Prepare SSH configuration
         run: |
-          install -d -m 700 ~/.ssh
+          install -d -m 700 ~/.ssh ~/.ssh/cm
 
           echo "${{ vars.PROGKLUB_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
           chmod 600 ~/.ssh/known_hosts
@@ -169,6 +169,13 @@ jobs:
               echo "User ${{ vars.PROGKLUB_PROXY_USER }}"
               echo "IdentityFile ~/.ssh/proxy_private_key"
             fi
+
+            echo ""
+            echo "Host *"
+            echo "ControlMaster auto"
+            echo "ControlPath ~/.ssh/cm/%C"
+            echo "ControlPersist 10m"
+            echo "ServerAliveInterval 60"
           } > ~/.ssh/config
           chmod 600 ~/.ssh/config
 
