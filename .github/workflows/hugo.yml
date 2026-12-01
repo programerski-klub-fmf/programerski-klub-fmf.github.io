@@ -186,10 +186,10 @@ jobs:
       - name: Deploy to ProgKlub Server
         env:
           RCLONE_CONFIG_REMOTE_TYPE: sftp
-          RCLONE_CONFIG_REMOTE_SHELL_TYPE: none
+          RCLONE_CONFIG_REMOTE_SHELL_TYPE: unix
           RCLONE_CONFIG_REMOTE_MD5SUM_COMMAND: md5sum
           RCLONE_CONFIG_REMOTE_SHA1SUM_COMMAND: sha1sum
           RCLONE_CONFIG_REMOTE_SSH: ssh ${{ vars.PROGKLUB_SFTP_HOST }}
           RCLONE_CONFIG_REMOTE_KNOWN_HOSTS_FILE: ~/.ssh/known_hosts
         run: |
-          rclone sync website "remote:${{ vars.PROGKLUB_SFTP_DESTINATION }}" --progress
+          rclone sync website "remote:${{ vars.PROGKLUB_SFTP_DESTINATION }}" --checksum --progress
