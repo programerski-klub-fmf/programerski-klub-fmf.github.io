@@ -1,6 +1,6 @@
 ---
 title: Pisanje vzorcev za programabilno jelko
-presenter: Filip Štamcar
+presenter: Filip Štamcar & Vida Mlinar
 date: 2026-12-10 15:00:00 +01:00
 location: P.01
 format: long
