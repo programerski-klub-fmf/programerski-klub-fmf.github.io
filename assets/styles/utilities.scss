@@ -97,3 +97,12 @@ $masonry-gap: (
 .video:has(~ *) {
   margin-bottom: var(--bulma-content-block-margin-bottom);
 }
+
+.tag:not(body) {
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  min-height: 2em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
