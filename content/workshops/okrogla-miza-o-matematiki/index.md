@@ -4,6 +4,8 @@ presenter: Filip Koprivec, Sebastian Mežnar & Jure Slak
 date: 2026-12-22 17:00:00 +01:00
 location: 2.02
 format: long
+coverUrl: images/okrogla-miza.jpg
+coverAlt: Okrogla miza o vlogi matematike v programiranju
 published: 2026-12-18 19:43:43 +01:00
 ---
 
