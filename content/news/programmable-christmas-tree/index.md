@@ -1,5 +1,5 @@
 ---
-title: We built a programmable Christmas tree
+title: We built a programmable 3D Christmas tree
 date: 2026-12-25 14:34:20 +01:00
 coverUrl: /images/cover.jpg
 coverAlt: Programmable Christmas tree at FMF
