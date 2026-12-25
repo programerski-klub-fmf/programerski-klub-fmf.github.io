@@ -16,14 +16,14 @@
   <meta property="og:image:height" content="1024" />
 {{ end }}
 
-{{ with or .Params.Locale site.Language.Locale }}
+{{ with or .Params.locale site.Language.Locale }}
   <meta property="og:locale" content="{{ replace . `-` `_` }}" />
 {{ end }}
 
 {{ if .IsPage }}
   <meta property="og:type" content="article" />
   <meta property="article:section" content="{{ .CurrentSection.Title }}" />
-  {{ with .Params.Author }}
+  {{ with .Params.author }}
     <meta property="article:author" content="{{ . }}" />
   {{ end }}
   {{ $ISO8601 := "2006-01-02T15:04:05-07:00" }}
