@@ -27,7 +27,8 @@ For those with slightly more programming knowledge, we also created [Jelkonda](h
 
 As it is expected from any decent Christmas tree, we also set up a custom Minecraft server showing the real-time simulation, and implemented Prometheus metrics for most of the project's components so we can monitor if everything works as expected.
 
-You can check more about the project on our [GitHub](https://github.com/Jelka-FMF), where you'll also find the source code of all components.
+You can check more about the project on our [GitHub](https://github.com/Jelka-FMF), where you'll also find the source code of all components,
+or view a video of our tree in action on [YouTube](https://www.youtube.com/watch?v=e_rIq-EvBQg).
 
 {{< gallery match="/images/christmas-tree-*.jpg" alt="Programmable Christmas tree at FMF" >}}
 
