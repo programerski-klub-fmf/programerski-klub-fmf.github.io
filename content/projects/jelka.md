@@ -13,4 +13,4 @@ Po vzoru [Matta Parkerja](https://youtu.be/TvlpIojusBE) smo pod sponzorstvom pod
 
 Jelka je postavljena decembra in januarja pri vhodu v stavbo matematike na Jadranski 21 in je prižgana od jutra do zaprtja stavbe.
 
-Vabljeni k postavljanju jelke in dodajanju novih funkcionalnosti. Kdor želi, lahko tudi prispeva svoje animacije na javni repozitorij.
+Vabljeni k postavljanju jelke in dodajanju novih funkcionalnosti. Kdor želi, lahko tudi prispeva svoje animacije na repozitorij [Storži](https://github.com/Jelka-FMF/Storzi).

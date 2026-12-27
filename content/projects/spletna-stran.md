@@ -8,4 +8,4 @@ contacts:
   - name: Filip Štamcar
 ---
 
-Programerski klub je svojo stran (na kateri si trenutno) postavil v prvih srečanjih svojega delovanja. Kasneje smo jo prenesli na generator statičnih strani *Hugo*. Delo na tem projektu vključuje vzdrževanje strani in kozmetične popravke.
+Programerski klub je svojo stran (na kateri si trenutno) postavil v prvih srečanjih svojega delovanja. Kasneje smo jo prenesli na generator statičnih strani *Hugo*. Delo na tem projektu vključuje pisanje objav, vzdrževanje strani in kozmetične popravke.
